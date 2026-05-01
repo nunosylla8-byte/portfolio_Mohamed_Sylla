@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+        body {
+            background-color: #fff9fb;
+        }
+
+        header {
+
+            background-color: white;
+            position: fixed;
+            margin: 0 auto;
+            top: 0;
+            left: 0;
+            right: 0;
+        }
+
+        .recmenu {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .logo {
+            width: 50px;
+            height: 50px;
+            border: 1px solid black;
+            border-radius: 30%;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+
+        .élégance1 {
+            margin-right: 550px;
+            margin-top: 20px;
+        }
+
+        .élégance {
+
+            margin-top: 2%;
+        }
+
+        .menu {
+            width: 400px;
+            height: 60px;
+         position: relative;
+        }
+
+        .rox {
+            line-height: 10px;
+        }
+
+        .kadia {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            list-style: none;
+        }
+
+        /* premiére partie */
+        .p1 {
+            height: 550px;
+            border: 1px solid black;
+            display: flex;
+            justify-content: space-between;
+            padding-top: 80px;
+            box-shadow: 0 0 3px 0 #000000;
+            background-color: white;
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .pa {
+            width: 58%;
+            height: 100%;
+
+        }
+
+        .pb {
+            width: 40%;
+            height: 100%;
+
+        }
+
+        .bouton1 {
+            width: 200px;
+            border-radius: 20px;
+            border: none;
+            margin-top: 20px;
+            margin-left: 3%;
+        }
+
+        .br {
+            margin-left: 3%;
+        }
+
+        .bouton2 {
+            width: 150px;
+            height: 40px;
+            border-radius: 20px;
+            border: none;
+            margin-top: 20px;
+            margin-left: 3%;
+            background-color: blue;
+            color: white;
+             box-shadow: 0 0 3px 0 #000000;
+        }
+
+        .bouton3 {
+            width: 150px;
+            height: 40px;
+            border-radius: 20px;
+            border: none;
+            margin-top: 20px;
+            margin-left: 3%;
+            background-color: wh;
+            color: black;
+             box-shadow: 0 0 3px 0 #000000;
+        }
+
+        .pére3 {
+            width: 90%;
+            height: 80px;
+            margin-left: 3%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 25px;
+        }
+
+        .r1 {
+            width: 30%;
+            height: 100%;
+            border-radius: 10px;
+            line-height: 10px;
+             box-shadow: 0 0 3px 0 #000000;
+        }
+
+
+        .p {
+            margin-left: 3%;
+        }
+
+        .h4 {
+            color: blue;
+              margin-left: 3%;
+        }
+
+        .photo {
+            width: 80%;
+            height: 500px;
+            background-color: white;
+            margin: 0 auto;
+            margin-top: 5px;
+            background-image: url('44df8a8008521b73d41ea3414e9f32b5.jpg');
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            box-shadow: 0 0 3px 0 #000000;
+        }
+
+        .collé {
+            width: 100px;
+            border-radius: 5px;
+            background-color: white;
+            margin-top: 30px;
+            margin-left: 630px;
+            color: black;
+            height: 30px;
+            border: none;
+            box-shadow: 0 0 3px 0 #000000;
+        }
+
+        /* deuxiéme partie */
+        .woury {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+            height: auto;
+            margin-top: 10px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .woury1 {
+            width: 100%;
+            height: 150px;
+             box-shadow: 0 0 3px 0 #000000;
+              background-color: white;
+        }
+
+        .alioune {
+            margin-left: 10px;
+        }
+
+        .aliou {
+            margin-left: 10px;
+            width: 90%;
+            height: auto;
+        }
+
+        /* troisiéme partie */
+        .yeux {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+            height: auto;
+            margin-top: 10px;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 20px;
+           border-radius: 10px;
+        }
+
+        .yeux1 {
+            width: 100%;
+            height: 280px;
+            gap: 20px;
+            border-radius: 10px;
+             box-shadow: 0 0 3px 0 #000000;
+              background-color: white;
+             
+        }
+
+        .yeux2 {
+            width: 100%;
+            height: 280px;
+            gap: 20px;
+            border-radius: 10px;
+             box-shadow: 0 0 3px 0 #000000;
+              background-color: white;
+        }
+
+        .yeux3 {
+            width: 100%;
+            height: 280px;
+            gap: 20px;
+            border-radius: 10px;
+             box-shadow: 0 0 3px 0 #000000;
+              background-color: white;
+        }
+
+        .yeux4 {
+            width: 100%;
+            height: 280px;
+            gap: 20px;
+            border-radius: 10px;
+             box-shadow: 0 0 3px 0 #000000;
+              background-color: white;
+        }
+
+        .yeux5 {
+            width: 100%;
+            height: 280px;
+            gap: 20px;
+            border-radius: 10px;
+             box-shadow: 0 0 3px 0 #000000;
+              background-color: white;
+        }
+
+        .yeux6 {
+            width: 100%;
+            height: 280px;
+            gap: 20px;
+            border-radius: 10px;
+             box-shadow: 0 0 3px 0 #000000;
+              background-color: white;
+        }
+
+
+        .bandit {
+            width: 100%;
+            height: 55%;
+            border-radius: 10px;
+             background-image: url('image.png');
+              background-position: center;
+              background-repeat: no-repeat;
+              background-size: cover;
+        }
+          .bandit2 {
+            width: 100%;
+            height: 55%;
+            border-radius: 10px;
+             background-image: url('sunu.png');
+              background-position: center;
+              background-repeat: no-repeat;
+              background-size: cover;
+        }
+          .bandit3 {
+            width: 100%;
+            height: 55%;
+            border-radius: 10px;
+             background-image: url('https://i.pinimg.com/1200x/24/4b/28/244b2874ce129d644ef2e07fd76de4e5.jpg');
+              background-position: center;
+              background-repeat: no-repeat;
+              background-size: cover;
+        }
+          .bandit4 {
+            width: 100%;
+            height: 55%;
+            border-radius: 10px;
+             background-image: url('https://i.pinimg.com/1200x/a5/7e/d6/a57ed65d8d684412890a0201e5e2f12a.jpg');
+              background-position: center;
+              background-repeat: no-repeat;
+              background-size: cover;
+        }
+          .bandit5 {
+            width: 100%;
+            height: 55%;
+            border-radius: 10px;
+             background-image: url('https://i.pinimg.com/736x/c9/86/71/c98671f726e4d9f1efa7efceac13d586.jpg');
+              background-position: center;
+              background-repeat: no-repeat;
+              background-size: cover;
+        }
+          .bandit6 {
+            width: 100%;
+            height: 55%;
+            border-radius: 10px;
+             background-image: url('https://i.pinimg.com/736x/5e/2d/52/5e2d521588d0cab1ada7f953475dc419.jpg');
+              background-position: center;
+              background-repeat: no-repeat;
+              background-size: cover;
+        }
+
+        .malaw {
+            height: auto;
+           width: 90%;
+            max-width: 1200px;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .malaw1 {
+            width: 100%;
+            height: 100px;
+            border-radius: 10px;
+             box-shadow: 0 0 3px 0 #000000;
+             background-color: white;
+             margin-top: 10px;
+        }
+
+        .p4 {
+            margin-left: 3%;
+            text-align: center;
+
+        }
+
+        .h44 {
+            color: blue;
+            text-align: center;
+        }
+
+        .Galass{
+          
+            height: 220px;
+        width: 90%;
+            max-width: 1200px;
+            margin: auto;
+            margin-top: 30px;
+            text-align: center;
+            background-color: blue;
+            color: white ;
+            border-radius: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .khaler{
+            width: 100%; 
+             height: auto;
+             
+        }
+         .collé1 {
+            width: 120px;
+            border-radius: 5px;
+            background-color: white;
+            margin-top: 30px;
+           text-align: center;
+            color: black;
+            height: 30px;
+            border: none;
+            box-shadow: 0 0 3px 0 #000000;
+             margin: 20px auto;
+             display: block;
+        }
+         .collé2 {
+            width: 120px;
+            border-radius: 5px;
+            background-color: white;
+            margin-top: 30px;
+           text-align: center;
+            color: black;
+            height: 30px;
+            border: none;
+            box-shadow: 0 0 3px 0 #000000;
+             margin: 20px auto;
+             display: block;
+        }
+         .collé3 {
+            width: 120px;
+            border-radius: 5px;
+            background-color: white;
+            margin-top: 30px;
+           text-align: center;
+            color: black;
+            height: 30px;
+            border: none;
+            box-shadow: 0 0 3px 0 #000000;
+             margin: 20px auto;
+             display: block;
+        }
+        /* fin */
+        .café{
+            color: black;
+            text-align: center;
+        padding-top: 15px;
+        }
+        .cris{
+            margin-top: 30px;
+        }
+        .distributeure{
+            height: 50px;
+            background-color: white;
+            margin-top: 30px;
+             width: 90%;
+            max-width: 1200px;
+            margin: auto;
+            color: black;
+            box-shadow: 0 0 3px 0 #000000;
+        }
+        @media(max-width:758px){
+            .p1{
+                flex-direction: column;
+                height: auto;
+            }
+            .pa, .pb{
+                width: 100%;
+            }
+            .photo{
+                height: 300px;
+            }
+            .woury,.yeux{
+                grid-template-columns: 1fr;
+            }
+            .malaw{
+                flex-direction: column;
+            }
+           .recmenu{
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            padding: 10px 20px;
+            width: 100%;
+            position: relative;
+           }
+           .rox{
+            display: none;
+           }
+           .row{
+            display: none;
+           }
+           .élégance1{
+            margin: 0;
+           }
+           .kadia{
+            flex-direction: column;
+            gap: 20px;
+            align-items: center;
+            padding: 15px;
+           }
+           .hamburger{
+           display: block;
+           }
+           #navMenu {
+            display: none;
+            position: absolute;
+            width: 100%;
+            top: 60px;
+            right: 0;
+            background-color: white;
+            z-index: 999;
+           }
+            #navMenu .active{
+            display: block;
+           }
+         
+           .tog:checked ~ .navMenu {
+    display: block;   /* affiche le menu */
+}
+        }
+        .hamburger{
+            display: none;
+            font-size: 30px;
+            cursor: pointer;
+        }
+        #navMenu.active {
+           display: block;
+        }
+        .tog{
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- menu -->
+    <header>
+        <div class="recmenu">
+            <div class="logo">
+                <h2>MS</h2>
+            </div>
+            <div class="rox">
+                <h3 class="élégance1">Mohamed sylla</h3>
+                <p class="élégance">Portfolio étudiant professsionelle</p>
+            </div>
+            <input type="checkbox" id="toggle" class="tog">
+            <label for="toggle" class="hamburger">☰</label>
+            <div class="menu">
+                <!-- <div class="hamburger" onclick="toggleMenu()">☰</div> -->
+                <nav id="navMenu">
+                   
+                    <ul class="kadia">
+    <li><a href="#Acceuil">Accueil </a></li>
+    <li><a href="#Apropos" >A propos</a></li>
+    <li><a href="#Projet" >Projet</a></li>
+    <li><a href="#Contact">Contact</a></li>
+</ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <!-- premiére partie -->
+    <div class="p1" id="Acceuil">
+        <div class="pa">
+            <button class="bouton1">Portfolio moderne & évolutif</button>
+            <h1 class="br">Construire <br>mon parcours <br> avec passion,<br> créativité et <br>ambition</h1>
+            <p class="br">Bonjour, je suis Mohamed Sylla, étudiant passionnée par le numérique, <br> l'apprentissage et la
+                création
+                d'interfaces modernes. Je développe <br>progressivement mon univers académique et personnel à travers
+                des <br>
+                projets concrets, simples et soignés.</p>
+            <button class="bouton2" id="Projet">voir mes projets</button>
+            <button class="bouton3" id="">Me contacter</button>
+            <div class="pére3">
+                <div class="r1">
+                    <h4 class="h4">5+</h4>
+                    <p class="p"> Projets réalisés</p>
+                </div>
+                <div class="r1">
+                    <h4 class="h4">100%</h4>
+                    <p class="p">Motivation & progression</p>
+                </div>
+                <div class="r1">
+                    <h4 class="h4">UI</h4>
+                    <p class="p"> Design & web moderne</p>
+                </div>
+            </div>
+        </div>
+        <div class="pb">
+            <div class="photo"></div>
+        </div>
+    </div>
+    <!-- deuxiéme partie -->
+    <button class="collé1" id="Apropos">A propos de moi</button>
+    <div class="woury">
+        <div class="woury1">
+            <h3 class="alioune">Mon parcours</h3>
+            <div class="aliou">
+                <span>Je suis une étudiant curieux et motivée, avec un fort intérêt pour les outils numériques, le web
+                    et
+                    la communication visuelle. J'aime apprendre en pratiquant, construire de petits projets concrets et
+                    améliorer progressivement mes compétences.</span>
+            </div>
+        </div>
+        <div class="woury1">
+            <h3 class="alioune">Mes objectifs</h3>
+            <div class="aliou">
+                <span>
+                    Mon objectif est de développer un profil solide, capable de relier connaissances académiques,
+                    créativité personnelle et compétences techniques. Je souhaite bâtir un portfolio clair, sérieux et
+                    évolutif.</span>
+            </div>
+        </div>
+        <div class="woury1">
+            <h3 class="alioune">Mes qualités</h3>
+            <div class="aliou">
+                <span>Je suis organisée, persévérante, attentive aux détails et toujours prête à apprendre. J'aime les
+                    interfaces bien structurées, les contenus lisibles et les réalisations simples mais soignées.</span>
+            </div>
+        </div>
+        <div class="woury1">
+            <h3 class="alioune">Ce que je recherche</h3>
+            <div class="aliou">
+                <span>
+                    Je recherche des opportunités d'apprentissage, des collaborations académiques, et des expériences
+                    qui me permettront de progresser dans le développement web, le design et la valorisation de projets
+                    personnels..</span>
+            </div>
+        </div>
+    </div>
+    <button class="collé2" id="Projet">Mes projets</button>
+    <div class="yeux">
+        <div class="yeux1">
+            <div class="bandit"></div>
+            <h3 class="alioune">Mini site vitrine</h3>
+            <div class="aliou">
+                <span>Réalisation d'un site simple, responsive et élégant pour présenter une activité, un service ou une
+                    identité personnelle.</span>
+            </div>
+        </div>
+        <div class="yeux2">
+            <div class="bandit2"></div>
+            <h3 class="alioune">Projet SUNUGAL SPORT 221</h3>
+            <div class="aliou">
+                <span>Mise en pratique de la logique interactive, de la manipulation du DOM et de fonctionnalités
+                    dynamiques utiles.</span>
+            </div>
+        </div>
+        <div class="yeux3">
+            <div class="bandit3"></div>
+            <h3 class="alioune">Interface web</h3>
+            <div class="aliou">
+                <span>Conception d'une interface claire avec sections bien organisées, navigation intuitive et design
+                    moderne.</span>
+            </div>
+        </div>
+        <div class="yeux4">
+            <div class="bandit4"></div>
+            <h3 class="alioune">Travail en groupe</h3>
+            <div class="aliou">
+                <span>Participation à des exercices collaboratifs pour améliorer l'organisation, la communication et le
+                    rendu final.</span>
+            </div>
+        </div>
+        <div class="yeux5">
+            <div class="bandit5"></div>
+            <h3 class="alioune">Présentation académique</h3>
+            <div class="aliou">
+                <span>
+                    Création de supports visuels structurés pour exposer un sujet de façon claire, cohérente et
+                    professionnelle.</span>
+            </div>
+        </div>
+        <div class="yeux6">
+            <div class="bandit6"></div>
+            <h3 class="alioune">Apprentissage continu</h3>
+            <div class="aliou">
+                <span>
+                    Exploration régulière de nouvelles méthodes, outils et bonnes pratiques pour améliorer mes
+                    réalisations.</span>
+            </div>
+        </div>
+    </div>
+    <!-- troisiéme partie -->
+    <button class="collé3">Mon profil</button>
+    <div class="malaw">
+        <div class="malaw1">
+            <h4 class="h44">UI</h4>
+            <p class="p4">Intéret pour web et le désign visuel</p>
+        </div>
+        <div class="malaw1">
+            <h4 class="h44">2026</h4>
+            <p class="p4">Année de progréssion et de consolidation</p>
+        </div>
+        <div class="malaw1">
+            <h4 class="h44">5+</h4>
+            <p class="p4">Projet d'apprentissage réalisée</p>
+        </div>
+        <div class="malaw1">
+            <h4 class="h44">100%</h4>
+            <p class="p4">Motivation pour apprendre et évoluer</p>
+        </div>
+    </div>
+    <!-- quatriéme partie -->
+      <div class="Galass">
+         <div class="khaler" id="Contact">
+             <h2 >Contact</h2>
+        <p>Je suis ouvert aux échanges,aux opportunités d'apprentissage et aux projets académiques ou <br>
+            personnels.N'hésitez pas a me contacter pour discuter,collaborer ou simplement découvrir mon univers.</p>
+            <button class="bouton2">Envoyer un email</button>
+            <button class="bouton3">Télécharger mon cv</button>
+         </div>
+      </div>
+       <!-- fin -->
+ <div class="distributeure">
+   <div class="cris">
+     <p class="café">© 2026 Mohamed Sylla — Portfolio étudiant/personels</p>
+   </div>
+</body>
+
+</html>
